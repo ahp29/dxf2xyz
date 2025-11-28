@@ -11,4 +11,4 @@ Prerequisites:
     For Windows users, you can run:
     python -m pip install ezdxf
 
-Usage: python dxf2points.py <dxf_file_path> <point resolution>
+Usage: python dxf2points.py [dxf_file_path] [point_resolution]
